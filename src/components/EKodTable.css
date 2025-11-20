@@ -1,0 +1,194 @@
+/* Mobil üçün Card Layout */
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ekod-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #e5e7eb;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ekod-card:active {
+  transform: scale(0.98);
+}
+
+.ekod-card.status-halal {
+  border-left-color: #10b981;
+}
+
+.ekod-card.status-haram {
+  border-left-color: #ef4444;
+}
+
+.ekod-card.status-subheli {
+  border-left-color: #f59e0b;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.card-kod {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.card-status {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.card-status.status-halal {
+  color: #10b981;
+  background: #d1fae5;
+}
+
+.card-status.status-haram {
+  color: #ef4444;
+  background: #fee2e2;
+}
+
+.card-status.status-subheli {
+  color: #f59e0b;
+  background: #fef3c7;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1f2937;
+  line-height: 1.4;
+}
+
+.card-menbe {
+  font-size: 0.85rem;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+/* Desktop üçün Table Layout */
+.table-container {
+  display: none;
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.ekod-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 0.95rem;
+}
+
+.ekod-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.ekod-table th {
+  padding: 18px 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.ekod-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.2s ease;
+}
+
+.ekod-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.ekod-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.ekod-table td {
+  padding: 16px 15px;
+  vertical-align: middle;
+}
+
+.kod-cell {
+  font-size: 1.1rem;
+  color: #667eea;
+  min-width: 80px;
+}
+
+.adi-cell {
+  font-weight: 500;
+  color: #1f2937;
+  min-width: 200px;
+}
+
+.menbe-cell {
+  color: #6b7280;
+  min-width: 150px;
+}
+
+.halalliq-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  min-width: 200px;
+}
+
+.status-icon {
+  font-size: 1.2rem;
+}
+
+.status-halal {
+  color: #10b981;
+}
+
+.status-haram {
+  color: #ef4444;
+}
+
+.status-subheli {
+  color: #f59e0b;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* Desktop üçün media query */
+@media (min-width: 768px) {
+  .card-container {
+    display: none;
+  }
+  
+  .table-container {
+    display: block;
+  }
+}
+

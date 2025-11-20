@@ -1,0 +1,86 @@
+.filter-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-label {
+  font-weight: 600;
+  color: #374151;
+  font-size: 0.9rem;
+}
+
+.button-group {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.filter-btn {
+  padding: 12px 10px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  background: white;
+  color: #374151;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.filter-btn:active {
+  transform: scale(0.97);
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-color: #667eea;
+  box-shadow: 0 2px 6px rgba(102, 126, 234, 0.3);
+}
+
+@media (min-width: 768px) {
+  .filter-buttons {
+    flex-direction: row;
+    gap: 20px;
+  }
+  
+  .filter-group {
+    flex: 1;
+  }
+  
+  .button-group {
+    display: flex;
+    flex-wrap: wrap;
+    grid-template-columns: none;
+  }
+  
+  .filter-btn {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    min-height: auto;
+  }
+  
+  .filter-btn:hover {
+    border-color: #667eea;
+    background: #f3f4f6;
+  }
+  
+  .filter-label {
+    font-size: 0.95rem;
+  }
+}
+
