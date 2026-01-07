@@ -43,6 +43,21 @@
   color: #667eea;
   text-align: center;
 }
+.back-btn {
+  background-color: #f0f0f0;
+  color: #333;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: #ddd;
+}
 
 @media (min-width: 768px) {
   .app {
