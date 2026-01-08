@@ -28,7 +28,7 @@ function App() {
         <button
           className="back-btn"
           onClick={() =>
-            (window.location.href = "https://eclectic-cucurucho-e6eb2d.netlify.app/")
+            (window.location.href = "")
           }
         >
           🔙 Ana səhifəyə qayıt
